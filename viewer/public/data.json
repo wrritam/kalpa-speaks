@@ -1,0 +1,870 @@
+[
+  {
+    "id": "d01",
+    "category": "date: slash dd/mm/yyyy (control, failed before)",
+    "text": "Delivery slot 17/12/2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d01-run-1.wav",
+        "ttfaMs": 341.17483300000004,
+        "totalMs": 1912.4460830000007,
+        "audioSeconds": 6.08,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d01-run-2.wav",
+        "ttfaMs": 342.4610420000008,
+        "totalMs": 1838.5582919999997,
+        "audioSeconds": 5.76,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d01-run-3.wav",
+        "ttfaMs": 337.2514579999988,
+        "totalMs": 1925.9086669999997,
+        "audioSeconds": 6.16,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d02",
+    "category": "date: slash dd/mm/yy",
+    "text": "Delivery slot 17/12/26, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d02-run-1.wav",
+        "ttfaMs": 351.6525839999995,
+        "totalMs": 1756.0954589999983,
+        "audioSeconds": 5.52,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d02-run-2.wav",
+        "ttfaMs": 440.67241699999795,
+        "totalMs": 1859.6265830000011,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d02-run-3.wav",
+        "ttfaMs": 338.47958299999664,
+        "totalMs": 1882.8011249999981,
+        "audioSeconds": 6,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d03",
+    "category": "date: slash single digits",
+    "text": "Delivery slot 7/1/2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d03-run-1.wav",
+        "ttfaMs": 345.4238750000004,
+        "totalMs": 1943.4654579999988,
+        "audioSeconds": 6.16,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d03-run-2.wav",
+        "ttfaMs": 337.5192500000012,
+        "totalMs": 1736.5537079999995,
+        "audioSeconds": 5.36,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d03-run-3.wav",
+        "ttfaMs": 354.7573340000017,
+        "totalMs": 1860.429084000003,
+        "audioSeconds": 5.84,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d04",
+    "category": "date: slash US order mm/dd/yyyy",
+    "text": "Delivery slot 12/17/2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d04-run-1.wav",
+        "ttfaMs": 345.55004100000224,
+        "totalMs": 2078.5814580000006,
+        "audioSeconds": 6.72,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d04-run-2.wav",
+        "ttfaMs": 335.17791600000055,
+        "totalMs": 2068.086457999998,
+        "audioSeconds": 6.72,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d04-run-3.wav",
+        "ttfaMs": 331.88962499999616,
+        "totalMs": 1804.3609589999978,
+        "audioSeconds": 5.76,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d05",
+    "category": "date: slash with spaces",
+    "text": "Delivery slot 17 / 12 / 2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d05-run-1.wav",
+        "ttfaMs": 335.7570829999968,
+        "totalMs": 2160.873166999998,
+        "audioSeconds": 7.04,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d05-run-2.wav",
+        "ttfaMs": 324.4795830000003,
+        "totalMs": 2017.1372919999994,
+        "audioSeconds": 6.56,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d05-run-3.wav",
+        "ttfaMs": 339.5736670000042,
+        "totalMs": 2113.4457919999986,
+        "audioSeconds": 6.8,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d06",
+    "category": "date: slash day and month only",
+    "text": "Delivery slot 17/12, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d06-run-1.wav",
+        "ttfaMs": 330.03320800000074,
+        "totalMs": 1636.3061249999955,
+        "audioSeconds": 5.04,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d06-run-2.wav",
+        "ttfaMs": 338.83329099999537,
+        "totalMs": 1530.6937079999989,
+        "audioSeconds": 4.56,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d06-run-3.wav",
+        "ttfaMs": 340.0387919999994,
+        "totalMs": 1625.9917499999938,
+        "audioSeconds": 4.96,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d07",
+    "category": "date: dash dd-mm-yyyy",
+    "text": "Delivery slot 17-12-2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d07-run-1.wav",
+        "ttfaMs": 333.1695420000033,
+        "totalMs": 1839.156667000003,
+        "audioSeconds": 5.84,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d07-run-2.wav",
+        "ttfaMs": 340.62054199998965,
+        "totalMs": 1818.64562499999,
+        "audioSeconds": 5.76,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d07-run-3.wav",
+        "ttfaMs": 335.6570410000131,
+        "totalMs": 1899.084916000007,
+        "audioSeconds": 6,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d08",
+    "category": "date: dash ISO yyyy-mm-dd",
+    "text": "Delivery slot 2026-12-17, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d08-run-1.wav",
+        "ttfaMs": 335.7074580000044,
+        "totalMs": 2072.0056659999973,
+        "audioSeconds": 6.72,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d08-run-2.wav",
+        "ttfaMs": 355.6999169999908,
+        "totalMs": 1982.304999999993,
+        "audioSeconds": 6.32,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d08-run-3.wav",
+        "ttfaMs": 344.7374170000112,
+        "totalMs": 1870.9936250000028,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d09",
+    "category": "date: dots dd.mm.yyyy",
+    "text": "Delivery slot 17.12.2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d09-run-1.wav",
+        "ttfaMs": 343.1567919999943,
+        "totalMs": 2202.427708999996,
+        "audioSeconds": 7.2,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d09-run-2.wav",
+        "ttfaMs": 360.1751249999943,
+        "totalMs": 2187.3376660000067,
+        "audioSeconds": 7.2,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d09-run-3.wav",
+        "ttfaMs": 355.1081659999909,
+        "totalMs": 2366.0509579999925,
+        "audioSeconds": 7.68,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "category": "date: month spelled out",
+    "text": "Delivery slot 17 December 2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d10-run-1.wav",
+        "ttfaMs": 336.5138750000042,
+        "totalMs": 1857.4157919999998,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d10-run-2.wav",
+        "ttfaMs": 342.1877499999973,
+        "totalMs": 1947.6417500000098,
+        "audioSeconds": 5.84,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d10-run-3.wav",
+        "ttfaMs": 335.74379099998623,
+        "totalMs": 1911.5349159999896,
+        "audioSeconds": 6.08,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "category": "date: short month",
+    "text": "Delivery slot 17 Dec 2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d11-run-1.wav",
+        "ttfaMs": 344.31612499999756,
+        "totalMs": 1914.320041999992,
+        "audioSeconds": 6.08,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d11-run-2.wav",
+        "ttfaMs": 337.71083400001226,
+        "totalMs": 1933.0314590000053,
+        "audioSeconds": 6.16,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d11-run-3.wav",
+        "ttfaMs": 333.87191699999676,
+        "totalMs": 1859.7700839999889,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "category": "date: ordinal",
+    "text": "Delivery slot 17th December 2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d12-run-1.wav",
+        "ttfaMs": 331.8413750000036,
+        "totalMs": 1845.0662500000035,
+        "audioSeconds": 5.84,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d12-run-2.wav",
+        "ttfaMs": 333.11387499999546,
+        "totalMs": 1948.3342499999999,
+        "audioSeconds": 5.76,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d12-run-3.wav",
+        "ttfaMs": 376.51795900000434,
+        "totalMs": 1874.0086250000168,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "category": "date: US written style",
+    "text": "Delivery slot December 17, 2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d13-run-1.wav",
+        "ttfaMs": 362.9181669999962,
+        "totalMs": 2013.9617089999956,
+        "audioSeconds": 6.48,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d13-run-2.wav",
+        "ttfaMs": 340.91699999998673,
+        "totalMs": 1882.3535409999895,
+        "audioSeconds": 6,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d13-run-3.wav",
+        "ttfaMs": 348.588791999995,
+        "totalMs": 1871.113457999978,
+        "audioSeconds": 6,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "category": "date: month and day only, written",
+    "text": "Delivery slot 17 December, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d14-run-1.wav",
+        "ttfaMs": 373.8301250000077,
+        "totalMs": 1576.8370839999989,
+        "audioSeconds": 4.8,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d14-run-2.wav",
+        "ttfaMs": 336.6901669999934,
+        "totalMs": 1569.6115419999987,
+        "audioSeconds": 4.8,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d14-run-3.wav",
+        "ttfaMs": 334.0083749999758,
+        "totalMs": 1618.6213329999882,
+        "audioSeconds": 4.96,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d15",
+    "category": "date: Hindi month, Devanagari",
+    "text": "Delivery slot 17 दिसंबर 2026, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d15-run-1.wav",
+        "ttfaMs": 335.11491699999897,
+        "totalMs": 1863.8657919999969,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d15-run-2.wav",
+        "ttfaMs": 348.1927920000162,
+        "totalMs": 1891.275834,
+        "audioSeconds": 6,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d15-run-3.wav",
+        "ttfaMs": 364.34854199999245,
+        "totalMs": 1880.1549999999988,
+        "audioSeconds": 6,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d16",
+    "category": "date: Devanagari digits with slashes",
+    "text": "Delivery slot १७/१२/२०२६, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d16-run-1.wav",
+        "ttfaMs": 330.8098330000066,
+        "totalMs": 1851.6503749999974,
+        "audioSeconds": 5.84,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d16-run-2.wav",
+        "ttfaMs": 398.18095800001174,
+        "totalMs": 1946.2972080000036,
+        "audioSeconds": 6.16,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d16-run-3.wav",
+        "ttfaMs": 339.0984579999931,
+        "totalMs": 1879.4908749999886,
+        "audioSeconds": 6,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d17",
+    "category": "date: date as words",
+    "text": "Delivery slot seventeen December twenty twenty-six, subah 10 se 12 baje ke beech ka hai.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d17-run-1.wav",
+        "ttfaMs": 336.1932499999821,
+        "totalMs": 1986.7794169999834,
+        "audioSeconds": 6.4,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d17-run-2.wav",
+        "ttfaMs": 335.88120800000615,
+        "totalMs": 1863.9869159999944,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d17-run-3.wav",
+        "ttfaMs": 350.60295899998164,
+        "totalMs": 1949.0694589999912,
+        "audioSeconds": 6.16,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d18",
+    "category": "date: date range with slashes",
+    "text": "Delivery 17/12/2026 se 19/12/2026 ke beech ho jayegi.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d18-run-1.wav",
+        "ttfaMs": 392.61175000001094,
+        "totalMs": 1967.6224590000056,
+        "audioSeconds": 6.32,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d18-run-2.wav",
+        "ttfaMs": 330.2246670000022,
+        "totalMs": 2049.0725000000093,
+        "audioSeconds": 6.64,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d18-run-3.wav",
+        "ttfaMs": 353.03491600000416,
+        "totalMs": 1943.0806659999944,
+        "audioSeconds": 6.16,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d19",
+    "category": "date: date range written",
+    "text": "Delivery 17 December se 19 December ke beech ho jayegi.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d19-run-1.wav",
+        "ttfaMs": 332.9664160000102,
+        "totalMs": 1281.8130829999864,
+        "audioSeconds": 3.68,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d19-run-2.wav",
+        "ttfaMs": 410.55408299999544,
+        "totalMs": 1327.883582999988,
+        "audioSeconds": 3.84,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d19-run-3.wav",
+        "ttfaMs": 343.67654099999345,
+        "totalMs": 1407.3731249999837,
+        "audioSeconds": 3.92,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d20",
+    "category": "date position: slash date at start",
+    "text": "17/12/2026 ko aapka order deliver ho jayega.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d20-run-1.wav",
+        "ttfaMs": 377.4354160000221,
+        "totalMs": 1638.8781250000175,
+        "audioSeconds": 3.84,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d20-run-2.wav",
+        "ttfaMs": 531.7577919999894,
+        "totalMs": 1867.4482499999867,
+        "audioSeconds": 4.4,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d20-run-3.wav",
+        "ttfaMs": 419.38541700001224,
+        "totalMs": 1437.2375840000168,
+        "audioSeconds": 3.84,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d21",
+    "category": "date position: written date at start",
+    "text": "17 December 2026 ko aapka order deliver ho jayega.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d21-run-1.wav",
+        "ttfaMs": 411.17654200000106,
+        "totalMs": 1573.646000000008,
+        "audioSeconds": 4.4,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d21-run-2.wav",
+        "ttfaMs": 347.1787089999998,
+        "totalMs": 1534.4599170000001,
+        "audioSeconds": 4.24,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d21-run-3.wav",
+        "ttfaMs": 340.4686250000086,
+        "totalMs": 1431.5720410000067,
+        "audioSeconds": 4.24,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d22",
+    "category": "date position: slash date at end",
+    "text": "Aapka order deliver hoga is date par: 17/12/2026.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d22-run-1.wav",
+        "ttfaMs": 375.2669590000005,
+        "totalMs": 1871.481541999994,
+        "audioSeconds": 5.44,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d22-run-2.wav",
+        "ttfaMs": 330.36141599999974,
+        "totalMs": 1633.5638749999925,
+        "audioSeconds": 5.04,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d22-run-3.wav",
+        "ttfaMs": 342.96450000000186,
+        "totalMs": 1845.5223340000084,
+        "audioSeconds": 5.52,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d23",
+    "category": "date position: written date at end",
+    "text": "Aapka order deliver hoga is date par: 17 December 2026.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d23-run-1.wav",
+        "ttfaMs": 411.273125000007,
+        "totalMs": 1646.7387910000107,
+        "audioSeconds": 5.04,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d23-run-2.wav",
+        "ttfaMs": 341.497000000003,
+        "totalMs": 1723.8362500000221,
+        "audioSeconds": 5.36,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d23-run-3.wav",
+        "ttfaMs": 411.00325000000885,
+        "totalMs": 1704.6832920000015,
+        "audioSeconds": 5.12,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d24",
+    "category": "english frame: slash date",
+    "text": "Your delivery is scheduled for 17/12/2026, between 10 AM and 12 PM.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d24-run-1.wav",
+        "ttfaMs": 329.2489159999823,
+        "totalMs": 2134.574499999988,
+        "audioSeconds": 6.96,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d24-run-2.wav",
+        "ttfaMs": 351.0574579999957,
+        "totalMs": 1818.9541660000104,
+        "audioSeconds": 5.6,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d24-run-3.wav",
+        "ttfaMs": 346.7754589999968,
+        "totalMs": 1914.145749999996,
+        "audioSeconds": 5.92,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d25",
+    "category": "english frame: dash date",
+    "text": "Your delivery is scheduled for 17-12-2026, between 10 AM and 12 PM.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d25-run-1.wav",
+        "ttfaMs": 347.97629200000665,
+        "totalMs": 2003.317875000008,
+        "audioSeconds": 6.48,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d25-run-2.wav",
+        "ttfaMs": 324.08608300000196,
+        "totalMs": 1969.7684169999848,
+        "audioSeconds": 6.32,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d25-run-3.wav",
+        "ttfaMs": 352.6087079999852,
+        "totalMs": 1927.454458000022,
+        "audioSeconds": 6.16,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d26",
+    "category": "english frame: written date",
+    "text": "Your delivery is scheduled for 17 December 2026, between 10 AM and 12 PM.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d26-run-1.wav",
+        "ttfaMs": 344.5750410000328,
+        "totalMs": 1906.619624999992,
+        "audioSeconds": 6.08,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d26-run-2.wav",
+        "ttfaMs": 332.9812920000404,
+        "totalMs": 1946.6359999999986,
+        "audioSeconds": 6.24,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d26-run-3.wav",
+        "ttfaMs": 359.68800000002375,
+        "totalMs": 1797.6875,
+        "audioSeconds": 5.6,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d27",
+    "category": "english frame: US slash date",
+    "text": "Your delivery is scheduled for 12/17/2026, between 10 AM and 12 PM.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d27-run-1.wav",
+        "ttfaMs": 339.2228330000071,
+        "totalMs": 1843.81341599999,
+        "audioSeconds": 5.84,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d27-run-2.wav",
+        "ttfaMs": 369.20825000002515,
+        "totalMs": 1970.4539170000353,
+        "audioSeconds": 6.32,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d27-run-3.wav",
+        "ttfaMs": 352.60912500001723,
+        "totalMs": 2041.419125000015,
+        "audioSeconds": 6.56,
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "d28",
+    "category": "english frame: numbers only",
+    "text": "Your order total is 1,499 rupees, and your order number is 48213.",
+    "runs": [
+      {
+        "run": 1,
+        "audio": "audio/d28-run-1.wav",
+        "ttfaMs": 361.5441250000149,
+        "totalMs": 2288.299583999964,
+        "audioSeconds": 7.52,
+        "status": "completed"
+      },
+      {
+        "run": 2,
+        "audio": "audio/d28-run-2.wav",
+        "ttfaMs": 342.3266669999575,
+        "totalMs": 2095.784874999954,
+        "audioSeconds": 6.8,
+        "status": "completed"
+      },
+      {
+        "run": 3,
+        "audio": "audio/d28-run-3.wav",
+        "ttfaMs": 359.9514590000035,
+        "totalMs": 2089.272209000017,
+        "audioSeconds": 6.8,
+        "status": "completed"
+      }
+    ]
+  }
+]

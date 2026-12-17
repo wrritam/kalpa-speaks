@@ -1,0 +1,152 @@
+[
+  {
+    "id": "01",
+    "category": "rupee amounts",
+    "text": "Aapka order ₹1,499 ka hai, aur COD charge ₹50 alag se lagega."
+  },
+  {
+    "id": "02",
+    "category": "rupee amounts",
+    "text": "Refund ₹12,349.50 aapke account mein 5 se 7 working days mein aa jayega."
+  },
+  {
+    "id": "03",
+    "category": "rupee amounts",
+    "text": "Total bill Rs. 2,50,000 hai, jisme GST 18% included hai."
+  },
+  {
+    "id": "04",
+    "category": "rupee amounts",
+    "text": "Is mahine ka EMI ₹8,750 hai, due date 5th ko hai."
+  },
+  {
+    "id": "05",
+    "category": "dates and times",
+    "text": "Aapka parcel 18 December ko shaam 6 baje tak deliver ho jayega."
+  },
+  {
+    "id": "06",
+    "category": "dates and times",
+    "text": "Delivery slot 17/12/2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "07",
+    "category": "dates and times",
+    "text": "Hamari support team Monday se Saturday, 9 AM se 7 PM tak available hai."
+  },
+  {
+    "id": "08",
+    "category": "dates and times",
+    "text": "Appointment kal dopahar 2:30 PM par confirm ho gayi hai."
+  },
+  {
+    "id": "09",
+    "category": "phone numbers and ids",
+    "text": "Apna number 98300 12345 hai, kya yeh sahi hai?"
+  },
+  {
+    "id": "10",
+    "category": "phone numbers and ids",
+    "text": "Aapka order ID hai ORD-48213-KOL, isse tracking page par daaliye."
+  },
+  {
+    "id": "11",
+    "category": "phone numbers and ids",
+    "text": "OTP hai 4 7 2 9 1 6, kisi ke saath share mat kijiye."
+  },
+  {
+    "id": "12",
+    "category": "phone numbers and ids",
+    "text": "Pincode 700034 ke liye delivery 2 din mein ho jayegi."
+  },
+  {
+    "id": "13",
+    "category": "product and brand names",
+    "text": "Aapne Nike Air Zoom Pegasus 41 order kiya tha, size UK 9."
+  },
+  {
+    "id": "14",
+    "category": "product and brand names",
+    "text": "Samsung Galaxy S25 Ultra ka 256GB variant abhi out of stock hai."
+  },
+  {
+    "id": "15",
+    "category": "product and brand names",
+    "text": "Aapka Zomato order Biryani Blues se pick up ho chuka hai."
+  },
+  {
+    "id": "16",
+    "category": "product and brand names",
+    "text": "Apple iPhone 16 Pro ke saath MagSafe charger free mil raha hai."
+  },
+  {
+    "id": "17",
+    "category": "abbreviations",
+    "text": "Aapka KYC verify ho gaya hai, ab UPI se payment kar sakte hain."
+  },
+  {
+    "id": "18",
+    "category": "abbreviations",
+    "text": "ETA 25 minutes hai, aur COD ke liye exact change ready rakhiye."
+  },
+  {
+    "id": "19",
+    "category": "abbreviations",
+    "text": "Is OTT plan mein 4K streaming, aur 5 devices tak support hai."
+  },
+  {
+    "id": "20",
+    "category": "abbreviations",
+    "text": "Aapka PNR number 2 4 5 8 9 1 3 7 6 5 hai, aur seat berth upper hai."
+  },
+  {
+    "id": "21",
+    "category": "devanagari and latin mixed",
+    "text": "आपका order आज शाम तक deliver हो जाएगा, tracking link आपके phone पर भेज दिया है।"
+  },
+  {
+    "id": "22",
+    "category": "devanagari and latin mixed",
+    "text": "कृपया अपना Aadhaar number और registered mobile नंबर confirm कीजिए।"
+  },
+  {
+    "id": "23",
+    "category": "devanagari and latin mixed",
+    "text": "आपकी booking confirm हो गई है, boarding pass आपके email पर आ जाएगा।"
+  },
+  {
+    "id": "24",
+    "category": "devanagari and latin mixed",
+    "text": "Refund ₹1,299 आपके original payment method में 3 दिन में आ जाएगा।"
+  },
+  {
+    "id": "25",
+    "category": "english words inside hindi",
+    "text": "Main aapko ek quick update dena chahta hoon ki aapka flight delay ho gaya hai."
+  },
+  {
+    "id": "26",
+    "category": "english words inside hindi",
+    "text": "Please yeh form fill kar dijiye, phir hum aapka account activate kar denge."
+  },
+  {
+    "id": "27",
+    "category": "english words inside hindi",
+    "text": "Sir, aapka complaint register ho gaya hai, resolution 48 ghante mein milega."
+  },
+  {
+    "id": "28",
+    "category": "english words inside hindi",
+    "text": "Yaar, meeting reschedule karni padegi, kya tum Friday ko free ho?"
+  },
+  {
+    "id": "29",
+    "category": "hard cases",
+    "text": "Aapka package Kolkata hub se Dum Dum, phir Salt Lake, aur uske baad Behala ke liye nikal chuka hai."
+  },
+  {
+    "id": "30",
+    "category": "hard cases",
+    "text": "Nahi nahi, woh wala nahi, doosra wala! Haan haan, wahi, ₹499 wala."
+  }
+]

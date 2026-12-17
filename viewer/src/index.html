@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A community listening test: 28 date sentences, with three recorded Kalpa speech runs each.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23395348'/%3E%3Cpath d='M9 10h3v12H9zm6-4h3v20h-3zm6 4h3v12h-3z' fill='%23faf9f5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+  <title>Dates, read aloud · Listening lab</title>
+</head>
+<body>
+  <header class="site-header">
+    <span class="wordmark"><span class="sound-mark" aria-hidden="true">▥</span> Listening lab <span class="edition">/ Dates</span></span>
+    <span class="study-tag">28 sentences · 84 recordings</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">A community speech experiment</p>
+      <h1 id="title">Dates, read aloud.</h1>
+      <p class="intro-line">kalpa-tts-1, same sentence, three runs each. Pick a sentence, then listen.</p>
+    </section>
+
+    <nav class="sentence-navigation" aria-label="Choose a sentence">
+      <div class="sentence-picker">
+        <label for="sentence">Sentence</label>
+        <select id="sentence" disabled><option>Loading…</option></select>
+        <span id="position" class="position" aria-live="polite">— of 28</span>
+      </div>
+      <div class="navigation-actions">
+        <span class="keyboard-hint"><kbd>←</kbd> <kbd>→</kbd> to move</span>
+        <button id="previous" class="secondary" type="button" disabled><span aria-hidden="true">←</span> Previous</button>
+        <button id="next" class="secondary" type="button" disabled>Next <span aria-hidden="true">→</span></button>
+      </div>
+    </nav>
+
+    <p id="error" class="error" role="alert" hidden></p>
+    <div class="workspace">
+      <section class="test-panel" aria-labelledby="test-heading">
+        <div class="panel-header"><h2 id="test-heading">The sentence</h2><span class="file-label">JSON · exact input</span></div>
+        <pre class="json-block" aria-label="Selected sentence JSON"><code id="json">Loading the recorded study…</code></pre>
+        <div class="panel-note">The category describes the variation being tested. The text is exactly what was sent for synthesis.</div>
+      </section>
+
+      <section class="audio-panel" aria-labelledby="audio-heading">
+        <div class="audio-header"><h2 id="audio-heading">Three takes. Same text.</h2><p>Listen for how the date is read in each run.</p></div>
+        <div class="playback-actions">
+          <button id="play-all" type="button" disabled><span aria-hidden="true">▶</span> Play all three</button>
+          <button id="stop" class="secondary" type="button" disabled>Stop</button>
+        </div>
+        <p id="playback-status" class="playback-status" role="status" aria-live="polite">Loading recordings…</p>
+        <div id="runs" class="runs"></div>
+        <p class="timing-note">TTFA is measured at the synthesis machine, from sending the flush to receiving first audio. Connection setup and browser playback buffering are excluded. Total is generation time, not audio duration.</p>
+      </section>
+    </div>
+  </main>
+  <footer>Unofficial community test. Not affiliated with Kalpa Labs.</footer>
+</body>
+</html>

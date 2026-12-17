@@ -1,0 +1,32 @@
+{
+  "name": "kalpa-hinglish-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Hinglish speech integration lab for the Kalpa Speech API.",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
+  },
+  "scripts": {
+    "sample": "node --import tsx src/sample.ts",
+    "stress": "node --import tsx src/stress.ts",
+    "report": "node --import tsx src/report.ts",
+    "demo": "node --import tsx server/server.ts",
+    "build:viewer": "node --import tsx viewer/build.ts",
+    "build": "tsc -p tsconfig.test.json && tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.19.43",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}

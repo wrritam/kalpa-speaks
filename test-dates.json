@@ -1,0 +1,142 @@
+[
+  {
+    "id": "d01",
+    "category": "date: slash dd/mm/yyyy (control, failed before)",
+    "text": "Delivery slot 17/12/2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d02",
+    "category": "date: slash dd/mm/yy",
+    "text": "Delivery slot 17/12/26, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d03",
+    "category": "date: slash single digits",
+    "text": "Delivery slot 7/1/2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d04",
+    "category": "date: slash US order mm/dd/yyyy",
+    "text": "Delivery slot 12/17/2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d05",
+    "category": "date: slash with spaces",
+    "text": "Delivery slot 17 / 12 / 2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d06",
+    "category": "date: slash day and month only",
+    "text": "Delivery slot 17/12, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d07",
+    "category": "date: dash dd-mm-yyyy",
+    "text": "Delivery slot 17-12-2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d08",
+    "category": "date: dash ISO yyyy-mm-dd",
+    "text": "Delivery slot 2026-12-17, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d09",
+    "category": "date: dots dd.mm.yyyy",
+    "text": "Delivery slot 17.12.2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d10",
+    "category": "date: month spelled out",
+    "text": "Delivery slot 17 December 2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d11",
+    "category": "date: short month",
+    "text": "Delivery slot 17 Dec 2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d12",
+    "category": "date: ordinal",
+    "text": "Delivery slot 17th December 2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d13",
+    "category": "date: US written style",
+    "text": "Delivery slot December 17, 2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d14",
+    "category": "date: month and day only, written",
+    "text": "Delivery slot 17 December, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d15",
+    "category": "date: Hindi month, Devanagari",
+    "text": "Delivery slot 17 दिसंबर 2026, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d16",
+    "category": "date: Devanagari digits with slashes",
+    "text": "Delivery slot १७/१२/२०२६, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d17",
+    "category": "date: date as words",
+    "text": "Delivery slot seventeen December twenty twenty-six, subah 10 se 12 baje ke beech ka hai."
+  },
+  {
+    "id": "d18",
+    "category": "date: date range with slashes",
+    "text": "Delivery 17/12/2026 se 19/12/2026 ke beech ho jayegi."
+  },
+  {
+    "id": "d19",
+    "category": "date: date range written",
+    "text": "Delivery 17 December se 19 December ke beech ho jayegi."
+  },
+  {
+    "id": "d20",
+    "category": "date position: slash date at start",
+    "text": "17/12/2026 ko aapka order deliver ho jayega."
+  },
+  {
+    "id": "d21",
+    "category": "date position: written date at start",
+    "text": "17 December 2026 ko aapka order deliver ho jayega."
+  },
+  {
+    "id": "d22",
+    "category": "date position: slash date at end",
+    "text": "Aapka order deliver hoga is date par: 17/12/2026."
+  },
+  {
+    "id": "d23",
+    "category": "date position: written date at end",
+    "text": "Aapka order deliver hoga is date par: 17 December 2026."
+  },
+  {
+    "id": "d24",
+    "category": "english frame: slash date",
+    "text": "Your delivery is scheduled for 17/12/2026, between 10 AM and 12 PM."
+  },
+  {
+    "id": "d25",
+    "category": "english frame: dash date",
+    "text": "Your delivery is scheduled for 17-12-2026, between 10 AM and 12 PM."
+  },
+  {
+    "id": "d26",
+    "category": "english frame: written date",
+    "text": "Your delivery is scheduled for 17 December 2026, between 10 AM and 12 PM."
+  },
+  {
+    "id": "d27",
+    "category": "english frame: US slash date",
+    "text": "Your delivery is scheduled for 12/17/2026, between 10 AM and 12 PM."
+  },
+  {
+    "id": "d28",
+    "category": "english frame: numbers only",
+    "text": "Your order total is 1,499 rupees, and your order number is 48213."
+  }
+]
